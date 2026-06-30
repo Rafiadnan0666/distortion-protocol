@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39dafbfa0b7fd6b40a6618b96d606320, type: 3}
+  m_Name: Sfx
+  m_EditorClassIdentifier: Assembly-CSharp::DistortionProtocol.SoundLibrary
+  attack: {fileID: 0}
+  hit: {fileID: 0}
+  explosion: {fileID: 0}
+  warning: {fileID: 0}
+  coreDestroyed: {fileID: 0}
+  bossSpawn: {fileID: 0}
+  glitch: {fileID: 0}
+  uiBeep: {fileID: 0}
+  missileStrike: {fileID: 0}
+  footstep: {fileID: 0}
